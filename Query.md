@@ -16,4 +16,5 @@ parent (Node) A parent node to run the query against
 ```
 
 **Returns** 
+
 Query Object
