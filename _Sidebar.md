@@ -1,3 +1,4 @@
 **[Home](https://github.com/ronhook/query/wiki)**
 - [Query](https://github.com/ronhook/query/wiki/Query)
 - [.select()](https://github.com/ronhook/query/wiki/.select())
+- [.before()](https://github.com/ronhook/query/wiki/.before())
