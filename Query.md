@@ -1,6 +1,6 @@
-### Query([selector, parent])
-
 The class constructor.
+
+### Query([selector, parent])
 
 **Parameters**
 
