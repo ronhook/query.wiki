@@ -2,4 +2,4 @@
 - [Query](https://github.com/ronhook/query/wiki/Query)
 - [.select()](https://github.com/ronhook/query/wiki/.select())
 - [.before()](https://github.com/ronhook/query/wiki/.before())
-- [.afer()](https://github.com/ronhook/query/wiki/.after())
+- [.after()](https://github.com/ronhook/query/wiki/.after())
