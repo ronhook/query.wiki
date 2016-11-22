@@ -5,3 +5,4 @@
 - [.after()](https://github.com/ronhook/query/wiki/.after())
 - [.start()](https://github.com/ronhook/query/wiki/.start())
 - [.End()](https://github.com/ronhook/query/wiki/.end())
+- [.empty()](https://github.com/ronhook/query/wiki/.empty())
