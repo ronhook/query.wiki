@@ -1,4 +1,4 @@
-**[Home](https://github.com/ronhook/query/wiki)**  
+###[Home](https://github.com/ronhook/query/wiki)
 
 **Selectors**  
 [Query](https://github.com/ronhook/query/wiki/Query) &nbsp; 
