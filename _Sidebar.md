@@ -1,14 +1,13 @@
-**[Home](https://github.com/ronhook/query/wiki)**
->- [Query](https://github.com/ronhook/query/wiki/Query)
-- [.select()](https://github.com/ronhook/query/wiki/.select())
+**[Home](https://github.com/ronhook/query/wiki)**  
+[Query](https://github.com/ronhook/query/wiki/Query), [.select()](https://github.com/ronhook/query/wiki/.select())
 
-**Manipulation**
->- [.before()](https://github.com/ronhook/query/wiki/.before())
-- [.after()](https://github.com/ronhook/query/wiki/.after())
-- [.start()](https://github.com/ronhook/query/wiki/.start())
-- [.End()](https://github.com/ronhook/query/wiki/.end())
-- [.empty()](https://github.com/ronhook/query/wiki/.empty())
-- [.html()](https://github.com/ronhook/query/wiki/.html())
+**Manipulation**  
+[.after()](https://github.com/ronhook/query/wiki/.after()) &nbsp; 
+[.before()](https://github.com/ronhook/query/wiki/.before()) &nbsp; 
+[.end()](https://github.com/ronhook/query/wiki/.end()) &nbsp;  
+[.empty()](https://github.com/ronhook/query/wiki/.empty()) &nbsp; 
+[.html()](https://github.com/ronhook/query/wiki/.html()) &nbsp; 
+[.start()](https://github.com/ronhook/query/wiki/.start())   
 
 **Attributes**
 >- [.prop()](https://github.com/ronhook/query/wiki/.prop())
