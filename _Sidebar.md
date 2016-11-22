@@ -3,3 +3,4 @@
 - [.select()](https://github.com/ronhook/query/wiki/.select())
 - [.before()](https://github.com/ronhook/query/wiki/.before())
 - [.after()](https://github.com/ronhook/query/wiki/.after())
+- [.start()](https://github.com/ronhook/query/wiki/.start())
