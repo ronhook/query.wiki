@@ -16,3 +16,6 @@
 **Functions**
 - [.each()](https://github.com/ronhook/query/wiki/.each())
 - [.once()](https://github.com/ronhook/query/wiki/.once())
+
+**Events**
+- [.on()](https://github.com/ronhook/query/wiki/.on())
