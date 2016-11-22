@@ -1,4 +1,4 @@
-# Query([selector, parent])
+### Query([selector, parent])
 
 The class constructor.
 
