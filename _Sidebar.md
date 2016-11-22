@@ -12,3 +12,6 @@
 
 **Attributes**
 - [.prop()](https://github.com/ronhook/query/wiki/.prop())
+
+**Functions**
+- [.each()](https://github.com/ronhook/query/wiki/.each())
