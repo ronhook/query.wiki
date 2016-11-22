@@ -13,7 +13,8 @@
 [.start()](https://github.com/ronhook/query/wiki/.start())   
 
 **Attributes**  
-[.prop()](https://github.com/ronhook/query/wiki/.prop())
+[.prop()](https://github.com/ronhook/query/wiki/.prop()) &nbsp; 
+[.toggle()](https://github.com/ronhook/query/wiki/.toggle())
 
 **Functions**  
 [.each()](https://github.com/ronhook/query/wiki/.each()) &nbsp; 
