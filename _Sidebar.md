@@ -15,6 +15,7 @@
 **Properties**  
 [.addClass()](https://github.com/ronhook/query/wiki/.addClass()) &nbsp; 
 [.prop()](https://github.com/ronhook/query/wiki/.prop()) &nbsp; 
+[.removeClass()](https://github.com/ronhook/query/wiki/.removeClass())  
 [.toggle()](https://github.com/ronhook/query/wiki/.toggle())
 
 **Functions**  
