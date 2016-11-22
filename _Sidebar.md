@@ -15,3 +15,4 @@
 
 **Functions**
 - [.each()](https://github.com/ronhook/query/wiki/.each())
+- [.once()](https://github.com/ronhook/query/wiki/.once())
