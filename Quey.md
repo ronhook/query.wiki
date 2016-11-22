@@ -1,5 +1,3 @@
-# Query
-
 A lightweight ES6 query selector that works with native JavaScript methods. It will support all queries supported with [.querySelectorAll()](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll).
 
 **Tested browsers**
