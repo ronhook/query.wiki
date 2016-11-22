@@ -12,7 +12,8 @@
 [.html()](https://github.com/ronhook/query/wiki/.html()) &nbsp; 
 [.start()](https://github.com/ronhook/query/wiki/.start())   
 
-**Attributes**  
+**Properties**  
+[.addClass()](https://github.com/ronhook/query/wiki/.addClass()) &nbsp; 
 [.prop()](https://github.com/ronhook/query/wiki/.prop()) &nbsp; 
 [.toggle()](https://github.com/ronhook/query/wiki/.toggle())
 
