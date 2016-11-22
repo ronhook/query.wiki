@@ -21,4 +21,5 @@
 
 **Events**  
 [.on()](https://github.com/ronhook/query/wiki/.on()) &nbsp; 
-[.trigger()](https://github.com/ronhook/query/wiki/.trigger())
+[.trigger()](https://github.com/ronhook/query/wiki/.trigger()) &nbsp; 
+[.off()](https://github.com/ronhook/query/wiki/.off())
