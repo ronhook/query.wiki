@@ -3,7 +3,8 @@
 **Selectors**  
 [Query](https://github.com/ronhook/query/wiki/Query) &nbsp; 
 [.find()](https://github.com/ronhook/query/wiki/.find()) &nbsp; 
-[.parent()](https://github.com/ronhook/query/wiki/.parent())  
+[.next()](https://github.com/ronhook/query/wiki/.next())  
+[.parent()](https://github.com/ronhook/query/wiki/.parent()) &nbsp; 
 [.select()](https://github.com/ronhook/query/wiki/.select())
 
 **Manipulation**  
