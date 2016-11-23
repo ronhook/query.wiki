@@ -6,7 +6,7 @@
 [.find()](https://github.com/ronhook/query/wiki/.find()) &nbsp; 
 [.next()](https://github.com/ronhook/query/wiki/.next())  
 [.parent()](https://github.com/ronhook/query/wiki/.parent()) &nbsp; 
-[.prev()](https://github.com/ronhook/query/wiki/.prev())  
+[.prev()](https://github.com/ronhook/query/wiki/.prev()) &nbsp; 
 [.remove()](https://github.com/ronhook/query/wiki/.remove()) &nbsp; 
 [.select()](https://github.com/ronhook/query/wiki/.select())
 
