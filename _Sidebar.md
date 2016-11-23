@@ -4,8 +4,8 @@
 [Query](https://github.com/ronhook/query/wiki/Query) &nbsp; 
 [.add()](https://github.com/ronhook/query/wiki/.add()) &nbsp; 
 [.find()](https://github.com/ronhook/query/wiki/.find()) &nbsp; 
-[.next()](https://github.com/ronhook/query/wiki/.next()) &nbsp; 
-[.parent()](https://github.com/ronhook/query/wiki/.parent())  
+[.next()](https://github.com/ronhook/query/wiki/.next())  
+[.parent()](https://github.com/ronhook/query/wiki/.parent()) &nbsp; 
 [.prev()](https://github.com/ronhook/query/wiki/.prev()) &nbsp; 
 [.remove()](https://github.com/ronhook/query/wiki/.remove()) &nbsp; 
 [.select()](https://github.com/ronhook/query/wiki/.select())
