@@ -28,6 +28,7 @@
 **Functions**  
 [.each()](https://github.com/ronhook/query/wiki/.each()) &nbsp; 
 [.is()](https://github.com/ronhook/query/wiki/.is()) &nbsp; 
+[.length](https://github.com/ronhook/query/wiki/.length)  
 [.once()](https://github.com/ronhook/query/wiki/.once())
 
 **Events**  
