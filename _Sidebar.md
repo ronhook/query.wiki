@@ -9,7 +9,7 @@
 [.parent()](https://github.com/ronhook/query/wiki/.parent()) &nbsp; 
 [.prev()](https://github.com/ronhook/query/wiki/.prev()) &nbsp; 
 [.remove()](https://github.com/ronhook/query/wiki/.remove()) &nbsp;  
-[.select()](https://github.com/ronhook/query/wiki/.select()) &nbsp;
+[.select()](https://github.com/ronhook/query/wiki/.select()) &nbsp; 
 [.text()](https://github.com/ronhook/query/wiki/.text())
 
 **Manipulation**  
