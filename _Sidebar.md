@@ -8,7 +8,7 @@
 [.parent()](https://github.com/ronhook/query/wiki/.parent()) &nbsp; 
 [.prev()](https://github.com/ronhook/query/wiki/.prev()) &nbsp; 
 [.remove()](https://github.com/ronhook/query/wiki/.remove()) &nbsp; 
-[.select()](https://github.com/ronhook/query/wiki/.select())
+[.select()](https://github.com/ronhook/query/wiki/.select()) &nbsp;
 [.filter()](https://github.com/ronhook/query/wiki/.filter())
 
 **Manipulation**  
