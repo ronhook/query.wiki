@@ -3,13 +3,14 @@
 **Selectors**  
 [Query](https://github.com/ronhook/query/wiki/Query) &nbsp; 
 [.add()](https://github.com/ronhook/query/wiki/.add()) &nbsp; 
+[.filter()](https://github.com/ronhook/query/wiki/.filter()) &nbsp;
 [.find()](https://github.com/ronhook/query/wiki/.find()) &nbsp; 
 [.next()](https://github.com/ronhook/query/wiki/.next()) &nbsp; 
 [.parent()](https://github.com/ronhook/query/wiki/.parent()) &nbsp; 
 [.prev()](https://github.com/ronhook/query/wiki/.prev()) &nbsp; 
 [.remove()](https://github.com/ronhook/query/wiki/.remove()) &nbsp; 
 [.select()](https://github.com/ronhook/query/wiki/.select()) &nbsp;
-[.filter()](https://github.com/ronhook/query/wiki/.filter())
+[.text()](https://github.com/ronhook/query/wiki/.text())
 
 **Manipulation**  
 [.after()](https://github.com/ronhook/query/wiki/.after()) &nbsp; 
