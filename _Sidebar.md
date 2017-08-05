@@ -9,6 +9,7 @@
 [.prev()](https://github.com/ronhook/query/wiki/.prev()) &nbsp; 
 [.remove()](https://github.com/ronhook/query/wiki/.remove()) &nbsp; 
 [.select()](https://github.com/ronhook/query/wiki/.select())
+[.filter()](https://github.com/ronhook/query/wiki/.filter())
 
 **Manipulation**  
 [.after()](https://github.com/ronhook/query/wiki/.after()) &nbsp; 
