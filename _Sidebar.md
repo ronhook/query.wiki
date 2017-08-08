@@ -29,6 +29,7 @@
 
 **Functions**  
 [.each()](https://github.com/ronhook/query/wiki/.each()) &nbsp; 
+[.has()](https://github.com/ronhook/query/wiki/has()) &nbsp;
 [.is()](https://github.com/ronhook/query/wiki/.is()) &nbsp; 
 [.length](https://github.com/ronhook/query/wiki/.length) &nbsp; 
 [.once()](https://github.com/ronhook/query/wiki/.once())
