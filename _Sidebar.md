@@ -25,13 +25,13 @@
 [.css()](https://github.com/ronhook/query/wiki/.css()) &nbsp; 
 [.has()](https://github.com/ronhook/query/wiki/has()) &nbsp;
 [.is()](https://github.com/ronhook/query/wiki/.is()) &nbsp; 
+[.length](https://github.com/ronhook/query/wiki/.length) &nbsp; 
 [.prop()](https://github.com/ronhook/query/wiki/.prop()) &nbsp; 
 [.removeClass()](https://github.com/ronhook/query/wiki/.removeClass()) &nbsp; 
 [.toggle()](https://github.com/ronhook/query/wiki/.toggle())
 
 **Functions**  
 [.each()](https://github.com/ronhook/query/wiki/.each()) &nbsp; 
-[.length](https://github.com/ronhook/query/wiki/.length) &nbsp; 
 [.once()](https://github.com/ronhook/query/wiki/.once())
 
 **Events**  
