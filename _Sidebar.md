@@ -13,7 +13,7 @@
 **Manipulation**  
 [.after()](https://github.com/ronhook/query/wiki/.after()) &nbsp; 
 [.before()](https://github.com/ronhook/query/wiki/.before()) &nbsp; 
-[.empty()](https://github.com/ronhook/query/wiki/.empty()) &nbsp;  
+[.empty()](https://github.com/ronhook/query/wiki/.empty()) &nbsp; 
 [.end()](https://github.com/ronhook/query/wiki/.end()) &nbsp; 
 [.html()](https://github.com/ronhook/query/wiki/.html()) &nbsp; 
 [.remove()](https://github.com/ronhook/query/wiki/.remove()) &nbsp; 
