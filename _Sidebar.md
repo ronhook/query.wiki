@@ -8,8 +8,7 @@
 [.next()](https://github.com/ronhook/query/wiki/.next()) &nbsp; 
 [.parent()](https://github.com/ronhook/query/wiki/.parent()) &nbsp; 
 [.prev()](https://github.com/ronhook/query/wiki/.prev()) &nbsp; 
-[.select()](https://github.com/ronhook/query/wiki/.select()) &nbsp; 
-[.text()](https://github.com/ronhook/query/wiki/.text()) 
+[.select()](https://github.com/ronhook/query/wiki/.select())
 
 **Manipulation**  
 [.after()](https://github.com/ronhook/query/wiki/.after()) &nbsp; 
@@ -18,6 +17,7 @@
 [.end()](https://github.com/ronhook/query/wiki/.end()) &nbsp; 
 [.html()](https://github.com/ronhook/query/wiki/.html()) &nbsp; 
 [.remove()](https://github.com/ronhook/query/wiki/.remove()) &nbsp; 
+[.text()](https://github.com/ronhook/query/wiki/.text()) &nbsp: 
 [.start()](https://github.com/ronhook/query/wiki/.start())   
 
 **Properties**  
