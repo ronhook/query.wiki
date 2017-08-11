@@ -17,7 +17,7 @@
 [.end()](https://github.com/ronhook/query/wiki/.end()) &nbsp; 
 [.html()](https://github.com/ronhook/query/wiki/.html()) &nbsp; 
 [.remove()](https://github.com/ronhook/query/wiki/.remove()) &nbsp; 
-[.text()](https://github.com/ronhook/query/wiki/.text()) &nbsp: 
+[.text()](https://github.com/ronhook/query/wiki/.text()) &nbsp; 
 [.start()](https://github.com/ronhook/query/wiki/.start())   
 
 **Properties**  
