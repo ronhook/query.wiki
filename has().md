@@ -8,7 +8,7 @@ Checks if at least one of the nodes contains the selector
 
 **Example**
 
-```
+```js
 let Q = new Query();
 console.log(Q.select("a").has('.class'));
 ```
